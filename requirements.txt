@@ -1,0 +1,6 @@
+python-redmine
+html2text
+textile
+selenium
+webdriver-manager
+beautifulsoup4
